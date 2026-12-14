@@ -8,6 +8,8 @@ A portfolio project that turns flight delay data into clear on-time performance 
 
 ![Operations Intelligence workspace](docs/screenshots/operations-intelligence.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## The problem
 
 Airline delay data usually sits in separate files and systems, so it is hard to answer simple questions in one place: How punctual are we? Which routes are the worst? What is causing the delays? Which manual tasks are worth automating?
